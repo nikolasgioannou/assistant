@@ -1,0 +1,19 @@
+[tools]
+bun = "1.4.3"
+claude = "2.1.316"
+
+[tasks.setup]
+description = "Set up this repo from a fresh clone"
+run = '''
+set -e
+mise install
+bun install
+mkdir -p desk
+if [ ! -f desk/index.md ]; then
+  printf '# Index\n\nOne line per learnings file, saying what it covers. Paths are relative to `desk/`.\n\nNothing yet.\n' > desk/index.md
+fi
+if [ ! -f .mcp.json ]; then
+  printf '{\n  "mcpServers": {}\n}\n' > .mcp.json
+fi
+echo "Setup done. Add MCP servers with: claude mcp add --scope project --transport http <name> <url>"
+'''

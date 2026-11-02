@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+
+# Claude Code folder (nothing shared yet)
+/.claude/
+
+# Personal: content and MCP server list
+/desk/
+/.mcp.json
