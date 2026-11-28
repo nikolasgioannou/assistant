@@ -79,11 +79,11 @@ Skills:
 ## Tools
 
 - First-time setup: `mise run setup` (installs the pinned tools, packages, and git hooks, and creates `desk/` and `.mcp.json` if missing). The task lives in `mise.toml`; keep it working when setup changes.
-- Tool versions are pinned in `mise.toml`. Add new tools there, not globally.
+- Tool versions are pinned in `mise.toml`. Add new tools there, not globally. Tools specific to my machine (like the Claude CLI) go in `mise.local.toml`, which is gitignored.
 - Use Bun for packages and scripts (`bun add`, `bun run`).
 - Run `bun run check` to lint and check formatting; `bun run format` to fix formatting.
 - Commits must follow Conventional Commits (enforced by a commit hook).
-- MCP servers for this folder are configured in `.mcp.json`, which is gitignored because the list is personal. Manage them with the pinned Claude CLI, always with project scope:
+- MCP servers for this folder are configured in `.mcp.json`, which is gitignored because the list is personal. Manage them with the Claude CLI, always with project scope:
   - Add: `claude mcp add --scope project --transport http <name> <url>`
   - Check status: `claude mcp list`
   - Remove: `claude mcp remove --scope project <name>`

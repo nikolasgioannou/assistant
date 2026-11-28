@@ -1,6 +1,5 @@
 [tools]
 bun = "1.4.3"
-claude = "2.1.316"
 
 [tasks.setup]
 description = "Set up this repo from a fresh clone"

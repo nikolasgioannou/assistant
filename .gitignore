@@ -4,6 +4,7 @@ node_modules/
 # Claude Code folder (nothing shared yet)
 /.claude/
 
-# Personal: content and MCP server list
+# Personal: content, MCP server list, and machine-specific tools
 /desk/
 /.mcp.json
+/mise.local.toml
