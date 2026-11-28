@@ -23,7 +23,7 @@ Requires [mise](https://mise.jdx.dev). After cloning:
 mise run setup
 ```
 
-This installs the pinned tools (Bun, Claude CLI) and packages, sets up the git hooks, and creates your personal files (`desk/` and `.mcp.json`).
+This installs the pinned tools (Bun) and packages, sets up the git hooks, and creates your personal files (`desk/` and `.mcp.json`). Pin tools that only your machine needs, such as the Claude CLI, in `mise.local.toml` (gitignored).
 
 Then open the folder in Claude Code, start a session, and describe a task.
 
@@ -35,6 +35,7 @@ Then open the folder in Claude Code, start a session, and describe a task.
 | `desk/`           | Everything personal: notes, drafts, data, learnings | No      |
 | `.claude/skills/` | Your skills                                         | No      |
 | `.mcp.json`       | Your MCP servers                                    | No      |
+| `mise.local.toml` | Your machine-specific tool pins                     | No      |
 
 Everything personal is gitignored, so you can fork this repo and keep your own data private.
 
